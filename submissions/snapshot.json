@@ -3,16 +3,16 @@
   "content_id": "oop-python",
   "content_version": "1.0.0",
   "course_commit": "b16f5f599dca6e979ff3e2cce0c94661d670561f",
-  "generated_at": "2026-12-17T08:19:14Z",
+  "generated_at": "2026-12-17T08:22:19Z",
   "installation_id": "6e02f78f-f1ae-40d8-bd65-41c65c6b5935",
   "integrity_flags": [],
-  "log_head_hash": "76e851b39fa183d3ec4419dcc2a4517f3464b13ddc00dd7e1006824d829e5768",
-  "log_head_seq": 27,
-  "previous_commit": "12a77fbed58c1991272445175a521e0fa48b70d9",
-  "previous_snapshot_hash": "34751b752029c2a2cccd02aaacb8f675987f230b03aea5074a17593fb8a96b5c",
+  "log_head_hash": "222ab684b5419cd882948b785d8b5f46f473e4cfb34630e515eecc8fade3e9bc",
+  "log_head_seq": 28,
+  "previous_commit": "ebccb59f152a3c4423181b4b483cdf222cb43666",
+  "previous_snapshot_hash": "90722af19a39bbe46d44ad0aeb5434c1cbb1eaa0419babd993a7845dab530477",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "c2b965e4-4412-4806-b726-b4deed4f3277",
+  "snapshot_id": "3a8e25e5-5314-4e18-bd0c-c4cd968b7a0a",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -205,12 +205,12 @@
           },
           {
             "activity_id": "m2-fix-shared-list",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 2,
-              "score": 0
+              "score": 2
             },
-            "passed": false
+            "passed": true
           },
           {
             "activity_id": "m2-library-step2",
@@ -264,7 +264,7 @@
             "passed": false
           }
         ],
-        "activities_passed": 1,
+        "activities_passed": 2,
         "activities_total": 14,
         "best_assessment": null,
         "module_id": "m2-encapsulation"
@@ -674,11 +674,12 @@
         "module_id": "m6-advanced"
       }
     ],
-    "xp_total": 89
+    "xp_total": 96
   },
   "work_files": [
     "work/m1-classes-objects/m1-bank-account.py",
     "work/m1-classes-objects/m1-fix-self.py",
-    "work/m1-classes-objects/m1-rectangle.py"
+    "work/m1-classes-objects/m1-rectangle.py",
+    "work/m2-encapsulation/m2-fix-shared-list.py"
   ]
 }
