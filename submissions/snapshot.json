@@ -3,16 +3,16 @@
   "content_id": "oop-python",
   "content_version": "1.0.0",
   "course_commit": "b16f5f599dca6e979ff3e2cce0c94661d670561f",
-  "generated_at": "2026-12-17T10:24:32Z",
+  "generated_at": "2026-12-17T10:30:41Z",
   "installation_id": "6e02f78f-f1ae-40d8-bd65-41c65c6b5935",
   "integrity_flags": [],
-  "log_head_hash": "776ec8451dfb5e1528cc29ec6e5048a0f17ed21bc0a5f89645e5724f4d5f9116",
-  "log_head_seq": 96,
-  "previous_commit": "1d232b7c81a821db12b2814be3d9a93e5b06a468",
-  "previous_snapshot_hash": "76420aa49401a99e863b0e4b773a5dcc9e04f29f24f8612fbdc451dac2a142c2",
+  "log_head_hash": "59b1cc81290d2a500cf64375d17e3703857afb44a649321ed0373c1ce1afabb2",
+  "log_head_seq": 106,
+  "previous_commit": "e5c9583995df5febb5c3a51b583e7e4454c680dd",
+  "previous_snapshot_hash": "50bd8d9d5c1484015b0b2b9b54ef44aee59f4b53a3409416229a4711276877ed",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "fea67837-ff32-495b-9db5-7be8fbd075cd",
+  "snapshot_id": "bb599ead-6803-44ac-91fd-72f58eda2310",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -437,8 +437,11 @@
         "activities": [
           {
             "activity_id": "m4-car",
-            "attempts": 0,
-            "best_score": null,
+            "attempts": 2,
+            "best_score": {
+              "max": 2,
+              "score": 1
+            },
             "passed": false
           },
           {
@@ -552,7 +555,10 @@
         ],
         "activities_passed": 8,
         "activities_total": 15,
-        "best_assessment": null,
+        "best_assessment": {
+          "max": 8000,
+          "score": 4500
+        },
         "module_id": "m4-polymorphism-abstraction"
       },
       {
@@ -777,6 +783,7 @@
     "work/m3-inheritance/m3-fix-super.py",
     "work/m3-inheritance/m3-mixin.py",
     "work/m3-inheritance/m3-payroll.py",
+    "work/m4-polymorphism-abstraction/m4-car.py",
     "work/m4-polymorphism-abstraction/m4-fix-abstract.py",
     "work/m4-polymorphism-abstraction/m4-shapes.py"
   ]
